@@ -1,0 +1,6 @@
+[2026-07-30 19:09:21] NMS started
+[2026-07-30 19:09:27] Login success: admin (ADMIN)
+[2026-07-30 19:09:30] NMS stopped
+[2026-07-30 20:13:40] NMS started
+[2026-07-30 20:13:47] Login success: admin (ADMIN)
+[2026-07-30 20:13:49] NMS stopped
